@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+@plugin 'daisyui' {
+  themes: light --default, dark --prefersdark, coptic --default;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'coptic';
+  default: false;
+  color-scheme: light;
+  --color-primary: oklch(45% 0.15 55);
+  --color-primary-content: oklch(98% 0.01 55);
+  --color-secondary: oklch(60% 0.14 250);
+  --color-secondary-content: oklch(98% 0.01 250);
+  --color-accent: oklch(75% 0.18 85);
+  --color-accent-content: oklch(20% 0.05 85);
+  --color-base-100: oklch(98% 0.01 85);
+  --color-base-200: oklch(94% 0.02 85);
+  --color-base-300: oklch(88% 0.03 85);
+  --color-base-content: oklch(22% 0.02 55);
+  --radius-box: 1rem;
+  --radius-field: 0.5rem;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
